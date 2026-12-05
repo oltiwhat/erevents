@@ -99,14 +99,14 @@ export function Contact() {
                 {
                   icon: Phone,
                   label: "Phone",
-                  value: "+383 44 123 456",
-                  href: "tel:+38344123456",
+                  value: "+383 48 343 722",
+                  href: "tel:+38348343722",
                 },
                 {
                   icon: Mail,
                   label: "Email",
-                  value: "hello@erevents.com",
-                  href: "mailto:hello@erevents.com",
+                  value: "oltiahmeti20@gmail.com",
+                  href: "mailto:oltiahmeti20@gmail.com",
                 },
               ].map((item) => (
                 <motion.a
